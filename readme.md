@@ -83,6 +83,3 @@ streamlit run app.py
 - Source citations
 - Error handling improvements
 
-## Disclaimer
-
-This project was customized and configured from an open-source implementation for educational and learning purposes.
